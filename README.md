@@ -1,3 +1,3 @@
-貴様みているなぁ！
+検証用のリポジトリです。
 
 THIS_IS_A_PRIVATE_REPOSITORY_OWNED_BY_TORICO
